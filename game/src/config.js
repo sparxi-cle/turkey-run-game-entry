@@ -1,0 +1,72 @@
+// Gobble Dash — tuning, stages, palette. One place for every number the game uses.
+export const CFG = {
+  width: 960,
+  height: 540,
+  groundY: 460,
+  gravity: 2400,
+  jumpSpeed: 880,
+  duckTime: 0.45,
+  baseSpeed: 260,
+  maxSpeed: 520,
+  speedRamp: 0.22,
+  startLives: 3,
+  escapeDistance: 1000,
+  cornScore: 10,
+  escapeBonus: 500,
+  invincibleTime: 1.4,
+  farmerCatchUp: 34,
+  farmerFallBack: 90,
+  farmerCatchDistance: 86,
+  farmerStartGap: 210,
+};
+
+export const COLORS = {
+  skyTop: '#f7b733',
+  skyMid: '#fcb85e',
+  skyLow: '#f9d976',
+  sun: '#fff3b0',
+  groundFarm: '#8a6b3d',
+  groundKitchen: '#7a5c46',
+  groundWoods: '#4a6b3a',
+  grass: '#7fae4c',
+  wood: '#6b4a2f',
+  woodDark: '#54371f',
+  fence: '#8b5a2b',
+  hay: '#e8b64c',
+  corn: '#ffd23f',
+  cornHusk: '#5da24a',
+  knife: '#dfe6ea',
+  knifeHandle: '#3d2b1f',
+  oven: '#4a4a52',
+  ovenFire: '#ff7b24',
+  pot: '#5b6770',
+  turkeyBody: '#8d5a2b',
+  turkeyBelly: '#c98a4b',
+  turkeyHead: '#a06a35',
+  turkeyBeak: '#e8912d',
+  turkeyWattle: '#d43d2a',
+  turkeyFeather: '#6b3d1c',
+  farmerShirt: '#3f6fb5',
+  farmerPants: '#4a3b2c',
+  farmerSkin: '#e8b98a',
+  farmerHat: '#e8c832',
+  hudBg: 'rgba(20,12,4,0.55)',
+  hudText: '#fff7e0',
+  danger: '#d43d2a',
+  good: '#7fbf3f',
+};
+
+export const STAGES = [
+  { name: 'FARMYARD', from: 0, to: 400, ground: 'farm', sky: 'dawn' },
+  { name: 'KITCHEN', from: 400, to: 800, ground: 'kitchen', sky: 'warm' },
+  { name: 'WOODS', from: 800, to: 1000, ground: 'woods', sky: 'dusk' },
+];
+
+// Hazard kinds the world spawns. height: 'low' = jump over, 'high' = duck under.
+export const HAZARDS = {
+  fence: { w: 34, h: 64, kind: 'low', score: 0 },
+  hay: { w: 56, h: 46, kind: 'low', score: 0 },
+  knife: { w: 26, h: 120, kind: 'high', score: 0 },
+  oven: { w: 84, h: 92, kind: 'low', score: 0 },
+  pot: { w: 52, h: 40, kind: 'low', score: 0 },
+};
