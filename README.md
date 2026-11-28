@@ -1,5 +1,9 @@
 # Gobble Dash — Turkey Escape
 
+[![make.fun](https://make.fun/badge/turkey-run-game-01.svg)](https://make.fun/bounty/turkey-run-game-01)
+[![rank](https://make.fun/badge/turkey-run-game-01/sparxi-cle/turkey-run-game-entry/rank.svg)](https://make.fun/bounty/turkey-run-game-01)
+[![reward](https://make.fun/badge/turkey-run-game-01/sparxi-cle/turkey-run-game-entry/reward.svg)](https://make.fun/bounty/turkey-run-game-01)
+
 A 2D Canvas turkey escape game. You are a turkey on Thanksgiving morning.
 The farmer is behind you with a pitchfork. Run 1000 m through the farmyard,
 the kitchen, and into the woods — or become dinner.
